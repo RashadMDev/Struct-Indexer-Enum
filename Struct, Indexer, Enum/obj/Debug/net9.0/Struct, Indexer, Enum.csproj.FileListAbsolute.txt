@@ -1,0 +1,14 @@
+/Users/rashad/Desktop/Struct, Indexer, Enum/Struct, Indexer, Enum/bin/Debug/net9.0/Struct, Indexer, Enum
+/Users/rashad/Desktop/Struct, Indexer, Enum/Struct, Indexer, Enum/bin/Debug/net9.0/Struct, Indexer, Enum.deps.json
+/Users/rashad/Desktop/Struct, Indexer, Enum/Struct, Indexer, Enum/bin/Debug/net9.0/Struct, Indexer, Enum.runtimeconfig.json
+/Users/rashad/Desktop/Struct, Indexer, Enum/Struct, Indexer, Enum/bin/Debug/net9.0/Struct, Indexer, Enum.dll
+/Users/rashad/Desktop/Struct, Indexer, Enum/Struct, Indexer, Enum/bin/Debug/net9.0/Struct, Indexer, Enum.pdb
+/Users/rashad/Desktop/Struct, Indexer, Enum/Struct, Indexer, Enum/obj/Debug/net9.0/Struct, Indexer, Enum.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rashad/Desktop/Struct, Indexer, Enum/Struct, Indexer, Enum/obj/Debug/net9.0/Struct, Indexer, Enum.AssemblyInfoInputs.cache
+/Users/rashad/Desktop/Struct, Indexer, Enum/Struct, Indexer, Enum/obj/Debug/net9.0/Struct, Indexer, Enum.AssemblyInfo.cs
+/Users/rashad/Desktop/Struct, Indexer, Enum/Struct, Indexer, Enum/obj/Debug/net9.0/Struct, Indexer, Enum.csproj.CoreCompileInputs.cache
+/Users/rashad/Desktop/Struct, Indexer, Enum/Struct, Indexer, Enum/obj/Debug/net9.0/Struct, Indexer, Enum.dll
+/Users/rashad/Desktop/Struct, Indexer, Enum/Struct, Indexer, Enum/obj/Debug/net9.0/refint/Struct, Indexer, Enum.dll
+/Users/rashad/Desktop/Struct, Indexer, Enum/Struct, Indexer, Enum/obj/Debug/net9.0/Struct, Indexer, Enum.pdb
+/Users/rashad/Desktop/Struct, Indexer, Enum/Struct, Indexer, Enum/obj/Debug/net9.0/Struct, Indexer, Enum.genruntimeconfig.cache
+/Users/rashad/Desktop/Struct, Indexer, Enum/Struct, Indexer, Enum/obj/Debug/net9.0/ref/Struct, Indexer, Enum.dll
